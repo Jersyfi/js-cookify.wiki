@@ -1,4 +1,4 @@
-## Setup
+# Get Started
 
 ## Bootstrap
 To get started first you need to insert the bootstrap css into the head of your html code.\
