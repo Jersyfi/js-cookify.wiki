@@ -24,6 +24,10 @@ In order to learn more about running this project click [here](./run-it).
 Initialization has a wide variety of ways to change all different kinds of values.\
 Click [here](./initialization) to learn more about it.
 
+### How to use
+Cookify is simple to use for toggling script tags.\
+Click [here](./how-to-use) to learn more about it.
+
 # Examples
 You can use the examples to copy and paste the customization in order to quickly start with this project.\
 Click [here](./examples) to go to the examples.
