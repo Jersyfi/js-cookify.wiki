@@ -1,5 +1,6 @@
 * [Home](https://github.com/Jersyfi/Cookify/wiki)
     * [Run it](https://github.com/Jersyfi/Cookify/wiki/run-it)
     * [Initialization](https://github.com/Jersyfi/Cookify/wiki/initialization)
+    * [How to use](https://github.com/Jersyfi/Cookify/wiki/how-to-use)
 * [Examples](https://github.com/Jersyfi/Cookify/wiki/examples)
 * [Changelog](https://github.com/Jersyfi/Cookify/wiki/changelog)
