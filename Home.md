@@ -18,7 +18,7 @@ npm i cookify
 ```
 
 ### Run it
-It is simple to start off with this project. In order to learn more about running this project click [here](/run-it).
+It is simple to start off with this project. In order to learn more about running this project click [here](./run-it).
 
 ### Initialization
 
