@@ -19,11 +19,11 @@ npm i cookify
 
 ### Run it
 It is simple to start off with this project.\
-In order to learn more about running this project click [here](./Run-it).
+In order to learn more about running this project click [here](./run-it).
 
 ### Initialization
 Initialization has a wide variety of ways to change all different kinds of values.\
-Click [here](./Initialization) to learn more about it.
+Click [here](./initialization) to learn more about it.
 
 # Examples
 You can use the examples to copy and paste the customization in order to quickly start with this project.\
