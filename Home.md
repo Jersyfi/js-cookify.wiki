@@ -9,7 +9,6 @@ For more Information about bootstrap visit the [Documentation](https://getbootst
 ```
 
 ## Cookify
-
 Cookify can be installed by using npm install.\
 Otherwise you can download and import the package by yourself.
 
@@ -28,3 +27,6 @@ Click [here](./initialization) to learn more about it.
 # Examples
 You can use the examples to copy and paste the customization in order to quickly start with this project.\
 Click [here](./examples) to go to the examples.
+
+# Changelog
+See the [Changelog](./changelog) for more information on what has changed.
