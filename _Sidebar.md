@@ -1,0 +1,5 @@
+# [Home](https://github.com/Jersyfi/Cookify/wiki)
+## [Run it](https://github.com/Jersyfi/Cookify/wiki)
+## [Initialization](https://github.com/Jersyfi/Cookify/wiki)
+# [Examples](https://github.com/Jersyfi/Cookify/wiki)
+# [Changelog](https://github.com/Jersyfi/Cookify/wiki)
