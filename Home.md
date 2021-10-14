@@ -1,3 +1,6 @@
+> Cookify already is in **Version 3** so please use the new version. Click [here](https://github.com/Jersyfi/Cookify) to get to the repository and the new documentation. There is no possebility in upgrading from the old version to the new one because i dropped the UI Bootstrap builder that everyone can do his own style.
+
+
 # Get Started
 
 ## Bootstrap
